@@ -3,7 +3,7 @@ local item_sounds = require("__base__.prototypes.item_sounds")
 local quantum_quality_module_recipe = {
     type = "recipe",
     name = "quantum-quality-module",
-    category = "electronics-or-assembling",
+    categories = {"advanced-crafting", "electromagnetics"},
     enabled = false,
     ingredients =
     {
@@ -28,7 +28,7 @@ local quantum_quality_module = {
     drop_sound = item_sounds.module_inventory_move,
     stack_size = 50,
     weight = 20 * kg,
-    effect = { quality = 10.0, consumption = 10.0, speed = -0.5 }
+    effect = { quality = 1.0, consumption = 10.0, speed = -0.5 }
 }
 
 local quantum_quality_module_tech = {
